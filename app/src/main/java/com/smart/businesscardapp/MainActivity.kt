@@ -49,7 +49,7 @@ fun BusinessCard() {
 
         // 🔥 Profile Image
         Image(
-            painter = painterResource(id = R.drawable.business),
+            painter = painterResource(id = R.drawable.netbusiness),
             contentDescription = "Profile Image",
             modifier = Modifier
                 .size(140.dp)
@@ -66,14 +66,14 @@ fun BusinessCard() {
 
         // Name
         Text(
-            text = "Ameh Sunday",
+            text = "Ahmad mahdeey ",
             fontSize = 34.sp,
             fontWeight = FontWeight.Bold
         )
 
         // Title
         Text(
-            text = "Full Stack Developer",
+            text = "Network technician 🌐",
             fontSize = 18.sp,
             color = MaterialTheme.colorScheme.primary
         )
@@ -82,8 +82,8 @@ fun BusinessCard() {
 
         // Contact Info
         ContactRow(info = "📞 +234 800 000 0000")
-        ContactRow(info = "📧 ameh@example.com")
-        ContactRow(info = "🌐 www.ameh.dev")
+        ContactRow(info = "📧 ahmad@example.com")
+        ContactRow(info = "🌐 www.ahmad_networks.dev")
     }
 }
 
