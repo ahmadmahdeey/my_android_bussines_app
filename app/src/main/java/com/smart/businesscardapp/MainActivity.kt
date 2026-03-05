@@ -66,7 +66,7 @@ fun BusinessCard() {
 
         // Name
         Text(
-            text = "Ahmad mahdeey ",
+            text = "Ahmad Mahdeey ",
             fontSize = 34.sp,
             fontWeight = FontWeight.Bold
         )
