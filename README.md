@@ -28,6 +28,6 @@ A modern Android Business Card application built using **Kotlin** and **Jetpack 
 
 ## 👨🏾‍💻 Author
 
-**Ameh Sunday**  
+**AHMAD MAHDEEY**  
 Full Stack Developer  
 Nigeria 🇳🇬
